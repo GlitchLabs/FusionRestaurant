@@ -8,7 +8,7 @@
 #include "JapaneseRestaurant.hpp"
 
 JapaneseRestaurant::JapaneseRestaurant(string name,string addr, bool tatamiAvailable): Restaurant(name, addr),hasTatami(tatamiAvailable){
-    
+    std::cout<<"Japanese Restaurant Constructed"<<std::endl;
 }
 
 void JapaneseRestaurant::describeCuisine(){

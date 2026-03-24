@@ -6,3 +6,11 @@
 //
 
 #include "MenuItem.hpp"
+using namespace std;
+MenuItem::MenuItem(string Name, double Price) : name(Name),price(Price){
+    std::cout<<"Menu Item Constructed"<<endl;
+}
+
+void MenuItem::display(){
+    cout<<name<< " - $"<<price<<endl;
+}

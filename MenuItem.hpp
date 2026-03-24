@@ -8,10 +8,14 @@
 #ifndef MenuItem_hpp
 #define MenuItem_hpp
 
+#include <iostream>
 #include <string>
+using namespace std;
 
 class MenuItem{
 public:
+    MenuItem(string Name, double Price);
+    void display();
 private:
     std::string name;
     double price;
